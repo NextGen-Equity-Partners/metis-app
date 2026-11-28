@@ -19,3 +19,5 @@ document.getElementById('ios-choices').addEventListener('click', event => {
   document.getElementById('view-title').textContent = screens[id][0];
   document.getElementById('view-copy').textContent = screens[id][1];
 });
+
+for (const button of document.querySelectorAll('#ios-choices button')) button.disabled = false;
