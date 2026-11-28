@@ -1,15 +1,15 @@
-# TellMeMore for Mac
+# TellMeMore 1.0
 
-TellMeMore brings Codex, Claude Code and terminal sessions together by project. Fork a conversation, run a linked subtask and open a recap when you come back.
+Talk to your terminal, send a question to a linked agent and come back to a recap. TellMeMore keeps Codex, Claude Code and terminal sessions together by project. The Mac app supports Chat, Work and Code, on-device dictation, project tools and optional API text chat through OpenRouter and xAI.
 
-[Product website](https://tellmemore-for-mac.maxx6618.chatgpt.site/) · [Download for Apple Silicon](https://github.com/NextGen-Equity-Partners/tmm/releases/download/v0.3.0-preview.1/TellMeMore-macOS-arm64.zip) · [Release notes and checksum](https://github.com/NextGen-Equity-Partners/tmm/releases/tag/v0.3.0-preview.1)
+[Product tour](https://tellmemore-for-mac.maxx6618.chatgpt.site/) · [Download for Apple Silicon](https://github.com/NextGen-Equity-Partners/tmm/releases/download/v1.0.0/TellMeMore-macOS-arm64.zip) · [Release notes and checksums](https://github.com/NextGen-Equity-Partners/tmm/releases/tag/v1.0.0)
 
-The macOS preview uses an ad hoc signature and has no Apple notarization. Your Mac or organization policy may block the first launch.
+## Use it on a phone
 
-This repository hosts the product website, public Mac releases and [user feedback](https://github.com/NextGen-Equity-Partners/tmm/issues). The public site runs on OpenAI Sites. This branch holds its website source. The screenshots show the actual TMM interface with fictional project data. See [third-party components](THIRD-PARTY.md) for credits and upstream sources.
+Open Cloud on your Mac and choose **Copy for phone** for a linked Claude Code or Codex Cloud task. The [mobile web companion](https://tellmemore-for-mac.maxx6618.chatgpt.site/mobile.html) saves the link on this device and opens it with the provider. The native SwiftUI app is available for the [iOS Simulator](https://github.com/NextGen-Equity-Partners/tmm/releases/download/v1.0.0/TellMeMore-iOS-Simulator.zip).
 
-## Share TellMeMore
+## Distribution
 
-[Download the 1200 × 630 social card](https://tellmemore-for-mac.maxx6618.chatgpt.site/assets/share.png).
+TMM AI Inc. develops TellMeMore. This repository hosts the website, downloads and [public feedback](https://github.com/NextGen-Equity-Partners/tmm/issues). The Mac preview is ad hoc signed. Apple notarization and App Store distribution are pending. See the [security page](https://tellmemore-for-mac.maxx6618.chatgpt.site/security.html).
 
-> Back at your desk with six agent chats open? TellMeMore keeps Codex, Claude Code and terminal sessions together by project. Open a recap, see the next step and carry on. The Apple Silicon Mac preview is available now.
+Product tour screenshots show the app with fictional project data. The iPhone view comes from the simulator. See [asset credits](THIRD-PARTY.md) and the [social preview](https://tellmemore-for-mac.maxx6618.chatgpt.site/assets/share.png).
