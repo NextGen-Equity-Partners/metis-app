@@ -36,3 +36,5 @@ document.querySelector('#add-task').onsubmit=e=>{
   if(persist([{url:task.url,title},...tasks.filter(t=>t.url!==task.url)].slice(0,200))){form.reset();result.textContent='Saved. Open the task below to continue.';}
 };
 draw();
+
+document.querySelector('#add-task button[type="submit"]').disabled = false;
