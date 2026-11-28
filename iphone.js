@@ -1,6 +1,6 @@
 const screens = {
   home: ['Start in your project.', 'Start a session, return to a recent chat or tap Details to reach project instructions, files, memory and schedules.'],
-  projects: ['Find the project you share.', 'Projects come first, then pinned chats and recents. A people icon marks projects with named viewers. Viewers can read the active chats you share with them.'],
+  projects: ['Find the project you share.', 'Open a pinned folder to see its chats. New starts a chat without a project. Use Move to project to file it later. A people icon marks projects with named viewers. Viewers can read the active chats you share with them.'],
   chat: ['Continue the same chat.', 'Open a conversation with its messages, model and branch. Tap its title to rename it, or move the chat and its subchats into another project.'],
   'native-chat': ['Open the connected iOS app.', 'This iPhone simulator is connected to an actual TMM runner. Use the project drawer to switch chats or Workspaces to change between your Mac and cloud runner.'],
   terminal: ['Type into a live shell.', 'Open Terminal and run a command on the connected computer. The output here is from a real keyboard test in the sample project.'],
