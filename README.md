@@ -1,8 +1,8 @@
-# TellMeMore 1.1
+# TellMeMore 1.2
 
 Talk to your terminal, send a question to a linked agent and come back to a recap. TellMeMore keeps Codex, Claude Code and terminal sessions together by project. The Mac app supports Chat, Work and Code, on-device dictation, project tools and optional API text chat through OpenRouter and xAI.
 
-[Product tour](https://tellmemore-for-mac.maxx6618.chatgpt.site/) · [Download for Apple Silicon](https://github.com/NextGen-Equity-Partners/tmm/releases/download/v1.1.0/TellMeMore-macOS-arm64.zip) · [Release notes and checksums](https://github.com/NextGen-Equity-Partners/tmm/releases/tag/v1.1.0)
+[Product tour](https://tellmemore-for-mac.maxx6618.chatgpt.site/) · [Download for Apple Silicon](https://github.com/NextGen-Equity-Partners/tmm/releases/download/v1.2.0/TellMeMore-macOS-arm64.zip) · [Release notes and checksums](https://github.com/NextGen-Equity-Partners/tmm/releases/tag/v1.2.0)
 
 ## Use it on a phone
 

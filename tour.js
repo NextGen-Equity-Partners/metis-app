@@ -1,4 +1,6 @@
 const views = {
+  'project-home': ['Start a session or pick up a recent chat.', 'Orbit Notes project with recent chats, instructions, reference files, memory and schedules.'],
+  preferences: ['Choose your appearance, chat tabs and sidebar previews.', 'General settings with appearance controls and two workspace switches.'],
   'terminal-session': ['Dictate a command, review the text and run it in the shell.', 'Live terminal displaying keyboard tests and a dictation control.'],
   'git-diff': ['Inspect the file and the exact lines changed on this branch.', 'The Git diff displays file changes in the project worktree.'],
   workspace: ['One chat, its branch and its linked tasks.', 'The Quick find chat in the Orbit Notes example project, with linked tasks, Git branch and account usage.'],

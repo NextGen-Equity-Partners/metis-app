@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TellMeMore 1.1 — Talk to your terminal</title>
-  <meta name="description" content="Speak your task, switch from chat to code and open your Mac or cloud workspace on iPhone. Explore TellMeMore 1.1 by TMM AI Inc.">
+  <title>TellMeMore 1.2 — Talk to your terminal</title>
+  <meta name="description" content="Speak your task, switch from chat to code and open your Mac or cloud workspace on iPhone. Explore TellMeMore 1.2 by TMM AI Inc.">
   <meta name="theme-color" content="#07090e">
   <link rel="canonical" href="https://tellmemore-for-mac.maxx6618.chatgpt.site/">
-  <meta property="og:type" content="website"><meta property="og:title" content="TellMeMore 1.1 — Talk to your terminal">
+  <meta property="og:type" content="website"><meta property="og:title" content="TellMeMore 1.2 — Talk to your terminal">
   <meta property="og:description" content="Voice, coding agents, shared project tools and cloud tasks in one project workspace.">
   <meta property="og:url" content="https://tellmemore-for-mac.maxx6618.chatgpt.site/"><meta property="og:image" content="https://tellmemore-for-mac.maxx6618.chatgpt.site/assets/share.png">
-  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="TellMeMore 1.1. Talk to your terminal. A project chat in the Mac app.">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="TellMeMore 1.2. Talk to your terminal. A project chat in the Mac app.">
   <meta name="twitter:card" content="summary_large_image"><link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="preload" href="assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="site.css"><script defer src="tour.js"></script>
@@ -22,9 +22,9 @@
 </div></header>
 <main id="main">
 <section class="hero wrap" aria-labelledby="headline">
-  <div><p class="platform"><span aria-hidden="true" class="indicator"></span>TellMeMore 1.1</p><h1 id="headline">Talk to your<br>terminal.</h1></div>
+  <div><p class="platform"><span aria-hidden="true" class="indicator"></span>TellMeMore 1.2</p><h1 id="headline">Talk to your<br>terminal.</h1></div>
   <div class="pitch"><p>Speak a task, send a side question to another agent and review the changes together. Pick up the same chats, project context and terminal on your iPhone.</p>
-    <a class="button primary" href="https://github.com/NextGen-Equity-Partners/tmm/releases/download/v1.1.0/TellMeMore-macOS-arm64.zip"><img alt="" width="19" height="19" src="assets/download.svg">Download for Mac</a>
+    <a class="button primary" href="https://github.com/NextGen-Equity-Partners/tmm/releases/download/v1.2.0/TellMeMore-macOS-arm64.zip"><img alt="" width="19" height="19" src="assets/download.svg">Download for Mac</a>
     <a class="button ios-cta" href="iphone.html">Explore TMM for iPhone</a><small>Mac preview for Apple Silicon · iOS and Safari</small>
   </div>
 </section>
@@ -32,20 +32,22 @@
   <div class="theater">
     <div class="window">
       <div class="titlebar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span>TellMeMore</span><span class="bar-end"></span></div>
-      <a id="full-size" class="full-size" href="assets/workspace.png" target="_blank" rel="noopener" aria-label="Open full-size workspace screenshot">
-        <img id="screen" fetchpriority="high" src="assets/workspace.png" width="1755" height="990" alt="The Quick find chat in the Orbit Notes example project, with linked tasks, Git branch and account usage.">
+      <a id="full-size" class="full-size" href="assets/project-home.png" target="_blank" rel="noopener" aria-label="Open full-size workspace screenshot">
+        <img id="screen" fetchpriority="high" src="assets/project-home.png" width="1495" height="900" alt="The Orbit Notes project with its composer, recent chats and project settings.">
       </a>
     </div>
   </div>
   <div class="tour-bar">
     <div class="view-choices" role="group" aria-label="Product views">
-      <button type="button" data-view="workspace" aria-pressed="true" aria-controls="screen">Workspace</button>
+      <button type="button" data-view="project-home" aria-pressed="true" aria-controls="screen">Project home</button>
+      <button type="button" data-view="workspace" aria-pressed="false" aria-controls="screen">Chat</button>
       <button type="button" data-view="terminal-session" aria-pressed="false" aria-controls="screen">Terminal</button>
       <button type="button" data-view="git-diff" aria-pressed="false" aria-controls="screen">Git diff</button>
       <button type="button" data-view="recap" aria-pressed="false" aria-controls="screen">Recap</button>
       <button type="button" data-view="map" aria-pressed="false" aria-controls="screen">Project map</button>
+      <button type="button" data-view="preferences" aria-pressed="false" aria-controls="screen">Settings</button>
     </div>
-    <p id="caption" aria-live="polite">One chat, its branch and its linked tasks.</p>
+    <p id="caption" aria-live="polite">Start a session or pick up a recent chat.</p>
   </div>
 </section>
 <section class="ecosystem wrap" aria-label="Providers and model access"><div class="rail-label"><h2>Choose your model</h2><button id="motion" type="button" aria-pressed="false">Pause motion</button></div><div class="rail-mask"><div class="rail-track"><div class="rail-group"><span class="provider"><img src="assets/providers/openai.svg" alt="" width="29" height="29"><span>OpenAI<small>Codex agent</small></span></span><span class="provider"><img src="assets/providers/claude.svg" alt="" width="29" height="29"><span>Claude<small>Claude Code agent</small></span></span><span class="provider"><img src="assets/providers/openrouter.svg" alt="" width="29" height="29"><span>OpenRouter<small>API text chat</small></span></span><span class="provider"><img src="assets/providers/grok.svg" alt="" width="29" height="29"><span>Grok<small>xAI API text chat</small></span></span><span class="provider"><img src="assets/providers/gemini.svg" alt="" width="29" height="29"><span>Gemini<small>Via OpenRouter</small></span></span></div><div class="rail-group" aria-hidden="true"><span class="provider"><img src="assets/providers/openai.svg" alt="" width="29" height="29"><span>OpenAI<small>Codex agent</small></span></span><span class="provider"><img src="assets/providers/claude.svg" alt="" width="29" height="29"><span>Claude<small>Claude Code agent</small></span></span><span class="provider"><img src="assets/providers/openrouter.svg" alt="" width="29" height="29"><span>OpenRouter<small>API text chat</small></span></span><span class="provider"><img src="assets/providers/grok.svg" alt="" width="29" height="29"><span>Grok<small>xAI API text chat</small></span></span><span class="provider"><img src="assets/providers/gemini.svg" alt="" width="29" height="29"><span>Gemini<small>Via OpenRouter</small></span></span></div></div></div><p>Use a native agent for terminal work. Ask OpenRouter or xAI for a text reply in the same chat with a provider API key. Available models depend on your provider account.</p></section>
@@ -69,10 +71,10 @@
 <section class="download wrap" id="download" aria-labelledby="download-title">
   <div class="download-card"><div class="download-lead"><div class="app-icon" aria-hidden="true"><img src="assets/mark.svg" alt="" width="66" height="66"></div><h2 id="download-title">Your workspace<br>is ready.</h2></div>
   <div class="download-copy"><h3>Get TellMeMore for Mac</h3><p>Unzip TellMeMore, then connect ChatGPT, Claude or an API model. Choose a GitHub project or start a personal chat.</p>
-    <a class="button primary" href="https://github.com/NextGen-Equity-Partners/tmm/releases/download/v1.1.0/TellMeMore-macOS-arm64.zip"><img alt="" width="19" height="19" src="assets/download.svg">Download for Mac</a>
-    <p class="file-info">Version 1.1 preview · Apple Silicon · 118 MB</p>
+    <a class="button primary" href="https://github.com/NextGen-Equity-Partners/tmm/releases/download/v1.2.0/TellMeMore-macOS-arm64.zip"><img alt="" width="19" height="19" src="assets/download.svg">Download for Mac</a>
+    <p class="file-info">Version 1.2 preview · Apple Silicon · 118 MB</p>
     <p class="preview-info">This preview has an ad hoc signature and has not been notarized by Apple. macOS or a managed Mac policy may block the first launch.</p>
-    <a class="text-link" href="https://github.com/NextGen-Equity-Partners/tmm/releases/tag/v1.1.0">Release notes and checksum</a>
+    <a class="text-link" href="https://github.com/NextGen-Equity-Partners/tmm/releases/tag/v1.2.0">Release notes and checksum</a>
   </div></div>
 </section>
 </main>
