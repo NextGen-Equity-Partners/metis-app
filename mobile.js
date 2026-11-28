@@ -38,3 +38,37 @@ document.querySelector('#add-task').onsubmit=e=>{
 draw();
 
 document.querySelector('#add-task button[type="submit"]').disabled = false;
+
+const runner = document.getElementById('open-runner');
+const nativeLink = document.getElementById('open-native');
+const runnerResult = document.getElementById('runner-result');
+function runnerUrl(value) {
+  try {
+    const url = new URL(value.trim());
+    if (url.protocol === 'https:' && url.hostname.endsWith('.ts.net') && !url.username && !url.password &&
+        url.pathname === '/' && !url.search && !url.hash) return url.origin + '/';
+  } catch {}
+  return '';
+}
+function updateNative() {
+  const address = runnerUrl(runner.elements.address.value);
+  nativeLink.hidden = !address;
+  if (address) nativeLink.href = 'tellmemore://workspace?' + new URLSearchParams({ type:runner.elements.target.value, url:address });
+  else nativeLink.removeAttribute('href');
+}
+function restoreRunner() {
+  const type = runner.elements.target.value;
+  try { runner.elements.address.value = runnerUrl(localStorage.getItem('tmm.runner.'+type) || ''); } catch {}
+  runnerResult.textContent = ''; updateNative();
+}
+runner.elements.target.addEventListener('change',restoreRunner);
+runner.elements.address.addEventListener('input',updateNative);
+runner.addEventListener('submit',e=>{
+  e.preventDefault();
+  const address=runnerUrl(runner.elements.address.value);
+  if(!address){runnerResult.textContent='Paste the private Tailscale HTTPS address shown by TMM.';return;}
+  try {localStorage.setItem('tmm.runner.'+runner.elements.target.value,address);} catch {}
+  location.assign(address);
+});
+restoreRunner();
+runner.querySelector('button[type="submit"]').disabled=false;

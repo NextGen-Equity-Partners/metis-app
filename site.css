@@ -17,3 +17,26 @@
 .phone-preview .phone-frame { width: min(100%, 240px); margin: 0; }
 .phone-preview .phone-frame img { display: block; aspect-ratio: 0.46; object-fit: cover; }
 .foot .operator-link { color: var(--muted, #a3aec1); font-size: .85rem; }
+
+.ios-cta { margin-left:.45rem; border:1px solid #445876; background:#121c2c; color:#ecf3ff; }
+.ios-hero,.ios-tour,.ios-native {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(28px,6vw,96px);padding-block:clamp(48px,7vw,100px);}
+.ios-hero h1 {font-size:clamp(3.3rem,6.4vw,6.5rem);line-height:.98;letter-spacing:-.066em;margin:.2em 0;}
+.ios-intro,.ios-route p,.ios-native p,#view-copy {color:var(--sub);line-height:1.55;max-width:48ch;}
+.ios-links {display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:22px;}
+.ios-pair {display:flex;align-items:center;gap:13px;justify-content:center;min-width:0;padding:20px 0 38px;}
+.ios-pair img,.ios-screen img {width:45%;height:auto;border:4px solid #293547;border-radius:clamp(15px,2vw,30px);box-shadow:0 20px 50px #01030b60;}
+.ios-pair img+img {transform:translateY(30px);}
+.ios-tour,.ios-native,.ios-route {border-top:1px solid var(--line,#263041);}
+.ios-choices {display:flex;gap:7px;flex-wrap:wrap;margin-block:25px;}
+.ios-choices button {border:1px solid #334156;background:#10141d;color:#cfdaea;padding:9px 14px;border-radius:22px;cursor:pointer;font:inherit;}
+.ios-choices button[aria-pressed=true] {color:#f2f6ff;background:#1b3356;border-color:#5177ae;}
+.ios-screen {margin:0;text-align:center;}
+.ios-screen img {width:min(100%,263px);}
+.ios-screen figcaption {font-size:.83rem;margin-top:.6rem;color:var(--sub);}
+.ios-route {padding-block:56px;}
+.ios-route>div {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;}
+.ios-native figure {width:min(235px,80%);}
+@media(max-width:700px){.mast nav .phone-nav{display:inline-flex}.ios-hero,.ios-tour,.ios-native,.ios-route>div{grid-template-columns:1fr;gap:19px;}.ios-hero{padding-top:38px;}.ios-pair{max-width:460px;}.ios-cta{margin:.5rem 0}.ios-screen img{max-width:244px}.ios-choices button{padding:8px 11px}.ios-route{padding-block:36px}}
+@media(max-width:385px){.mast nav{gap:8px}.mast .brand{font-size:1.04rem}.mast .github img{display:none}.mast-inner{gap:6px}}
+.phone-workspace select {width:100%;padding:12px;border:1px solid #394451;border-radius:8px;background:#131822;color:inherit;font:inherit;}
+[hidden]{display:none!important}

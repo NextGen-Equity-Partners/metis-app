@@ -40,18 +40,3 @@ function setPause(paused){document.querySelector('.rail-track').classList.toggle
 setPause(systemMotion.matches);
 motion.addEventListener('click',()=>setPause(motion.getAttribute('aria-pressed')!=='true'));
 systemMotion.addEventListener('change', e=>setPause(e.matches));
-
-const phoneViews = {
-  native: ['iphone-native', 'Native iPhone app showing the cloud task library', 'iPhone app · cloud task library'],
-  workspace: ['mobile-chat', 'Responsive TMM chat with project navigation and mode controls', 'TMM workspace · responsive chat view']
-};
-document.querySelector('.phone-choices').addEventListener('click', event => {
-  const button = event.target.closest('button[data-phone]');
-  if (!button) return;
-  const [file, alt, caption] = phoneViews[button.dataset.phone];
-  for (const choice of button.parentElement.children) choice.setAttribute('aria-pressed', String(choice === button));
-  const image = document.getElementById('phone-image');
-  image.src = 'assets/' + file + '.png';
-  image.alt = alt;
-  document.getElementById('phone-caption').textContent = caption;
-});
