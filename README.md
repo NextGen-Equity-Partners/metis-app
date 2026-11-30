@@ -10,6 +10,6 @@ The [iPhone tour](https://metis.maxx6618.chatgpt.site/iphone.html) shows the con
 
 ## Distribution
 
-TMM AI Inc. develops Metis. This repository hosts the website, downloads and [public feedback](https://github.com/NextGen-Equity-Partners/metis-app/issues). The Mac preview is ad hoc signed. Apple notarization and App Store distribution are pending. See the [security page](https://metis.maxx6618.chatgpt.site/security.html).
+HOM AI Inc. (House of Metis AI) develops Metis. This repository hosts the website, downloads and [public feedback](https://github.com/NextGen-Equity-Partners/metis-app/issues). The Mac preview is ad hoc signed. Apple notarization and App Store distribution are pending. See the [security page](https://metis.maxx6618.chatgpt.site/security.html).
 
 Product tour screenshots show the app with fictional project data. The iPhone view comes from the simulator. See [asset credits](THIRD-PARTY.md) and the [social preview](https://metis.maxx6618.chatgpt.site/assets/share.png).
