@@ -27,14 +27,14 @@ choices.addEventListener('click', event => {
 const modes = {
   chat: ['Understand the project','Ask a question with read-only native tools. The conversation keeps its history when you switch to making changes.'],
   work: ['Get a task done','Use configured tools and your selected project skill to research, draft or organize work in the project.'],
-  code: ['Build on a branch','For a Git project, TMM prepares a dedicated worktree. Inspect the diff, ask for a review and opt in to background pushes.']
+  code: ['Build on a branch','For a Git project, Metis prepares a dedicated worktree. Inspect the diff, ask for a review and opt in to background pushes.']
 };
 document.querySelector('.mode-choices').addEventListener('click', e=>{
   const selected=e.target.closest('button[data-mode]');if(!selected)return;
   const key=selected.dataset.mode;
   for(const b of selected.parentElement.children)b.setAttribute('aria-pressed',String(b===selected));
   document.querySelector('#mode-name').textContent=modes[key][0];document.querySelector('#mode-body').textContent=modes[key][1];
-  const image=document.querySelector('#mode-img');image.src='assets/mode-'+key+'.png';image.alt='TMM composer with '+selected.textContent+' selected';
+  const image=document.querySelector('#mode-img');image.src='assets/mode-'+key+'.png';image.alt='Metis composer with '+selected.textContent+' selected';
 });
 const motion=document.querySelector('#motion');
 const systemMotion=matchMedia('(prefers-reduced-motion: reduce)');

@@ -53,7 +53,7 @@ function runnerUrl(value) {
 function updateNative() {
   const address = runnerUrl(runner.elements.address.value);
   nativeLink.hidden = !address;
-  if (address) nativeLink.href = 'tellmemore://workspace?' + new URLSearchParams({ type:runner.elements.target.value, url:address });
+  if (address) nativeLink.href = 'metis://workspace?' + new URLSearchParams({ type:runner.elements.target.value, url:address });
   else nativeLink.removeAttribute('href');
 }
 function restoreRunner() {
@@ -66,7 +66,7 @@ runner.elements.address.addEventListener('input',updateNative);
 runner.addEventListener('submit',e=>{
   e.preventDefault();
   const address=runnerUrl(runner.elements.address.value);
-  if(!address){runnerResult.textContent='Paste the private Tailscale HTTPS address shown by TMM.';return;}
+  if(!address){runnerResult.textContent='Paste the private Tailscale HTTPS address shown by Metis.';return;}
   try {localStorage.setItem('tmm.runner.'+runner.elements.target.value,address);} catch {}
   location.assign(address);
 });
