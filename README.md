@@ -1,8 +1,8 @@
-# Metis 1.5.0
+# Metis 1.5.1
 
 Talk to your terminal, send a question to a linked agent and come back to a recap. Metis keeps Codex, Claude Code and terminal sessions together by project. The Mac app supports Chat, Work and Code, on-device dictation, project tools and optional API text chat through OpenRouter and xAI.
 
-[Product tour](https://metis.maxx6618.chatgpt.site/) · [Download for Apple Silicon](https://github.com/NextGen-Equity-Partners/metis-app/releases/download/v1.5.0/Metis-macOS-arm64.zip) · [Release notes and checksums](https://github.com/NextGen-Equity-Partners/metis-app/releases/tag/v1.5.0)
+[Product tour](https://metis.maxx6618.chatgpt.site/) · [Download for Apple Silicon](https://github.com/NextGen-Equity-Partners/metis-app/releases/download/v1.5.1/Metis-macOS-arm64.zip) · [Release notes and checksums](https://github.com/NextGen-Equity-Partners/metis-app/releases/tag/v1.5.1)
 
 ## Use it on a phone
 
